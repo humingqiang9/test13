@@ -1,1 +1,5 @@
-Nothing to ignore - the change list contains only a source code file (.adb) which should not be ignored.
+```bash
+# No build artifacts, dependencies, or temp files detected in changes
+# Only backup_script.sh was added, which appears to be a source file
+# No ignores needed
+```
