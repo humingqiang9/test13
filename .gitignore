@@ -1,4 +1,1 @@
-```
-# Configuration files
-config_*.xml
-```
+(doc_12345.tex is a source file, not a build artifact or temporary file, so no .gitignore rules are needed)
