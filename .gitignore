@@ -1,1 +1,19 @@
-Nothing should be ignored since only a Perl source file (.pl) was added without any build artifacts, dependencies, or temporary files.
+```
+# Configuration and deployment files
+*.yaml
+*.yml
+
+# Kubernetes/Deployment artifacts
+*.yaml
+*.yml
+!*.yaml  # Keep yaml files unless specifically ignored below
+
+# Keep the nginx deployment file
+!nginx-deployment.yaml
+```
+
+Wait, I need to reconsider. The only file added is `nginx-deployment.yaml` which is a source/config file, not a build artifact or temporary file. Following rule #6, since this contains only source/config files and no build artifacts, dependencies, or temp files, the output should be empty.
+
+```yaml
+
+```
