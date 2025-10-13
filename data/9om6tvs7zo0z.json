@@ -1,0 +1,15 @@
+{
+  "status": "success",
+  "timestamp": "2025-10-13T21:03:27.269693",
+  "data": {
+    "user_id": 3545,
+    "username": "18qgqnnw",
+    "email": "snsow@example.com",
+    "is_active": true,
+    "profile": {
+      "first_name": "YRdzdo",
+      "last_name": "HnLjfb",
+      "age": 18
+    }
+  }
+}
