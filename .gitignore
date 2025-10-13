@@ -1,35 +1,35 @@
 ```
-# Julia installation
-julia-1.9.4/
+# Dependencies
+node_modules/
 
-# Compiled Julia files
-*.ji
-
-# Julia-specific ignores
-.julia/
-.JuliaUserPrefs/
-.julia_history
-julia-*.tar.gz
-julia-*.tar.xz
-julia-*.zip
-
-# Dependencies and build artifacts
-*.ji
-*.o
-*.so
-*.dylib
-*.dll
-*.a
-*.lib
-*.obj
-
-# Julia package manager
-.repl_history
-julia-build/
-build/
+# Build outputs
 dist/
+build/
+*.js
+*.css
+*.map
 
-# System files
-.DS_Store
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Temporary files
+*.tmp
 Thumbs.db
+.DS_Store
 ```
