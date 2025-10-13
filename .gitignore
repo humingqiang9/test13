@@ -1,8 +1,4 @@
 ```
-#Temp files
-*.tmp
-*.temp
-
-#Process files
-processes_*.txt
+# Configuration and compose files
+docker-compose_*.yml
 ```
