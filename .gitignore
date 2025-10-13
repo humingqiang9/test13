@@ -1,12 +1,15 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.nimble
+*.nims
+*.so
+*.dll
+*.exe
+*.out
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+.nimble/
+nimcache/
 
 # Logs and temp files
 *.log
@@ -16,23 +19,20 @@ node_modules/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-
-# System files
-.DS_Store
-Thumbs.db
+*.swp
+*.swo
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Build directories
-dist/
-build/
-target/
+# System files
+.DS_Store
+Thumbs.db
 ```
