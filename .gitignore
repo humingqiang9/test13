@@ -1,11 +1,15 @@
 ```
-# Dependencies
-node_modules/
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+*.lock.hcl
 
-# Build artifacts
-dist/
-build/
-*.js
+# Logs and temp files
+*.log
+*.tmp
 
 # Environment
 .env
@@ -16,10 +20,7 @@ build/
 .vscode/
 .idea/
 
-# Logs
-*.log
-
-# Temp files
-*.tmp
-*.swp
+# OS
+.DS_Store
+Thumbs.db
 ```
