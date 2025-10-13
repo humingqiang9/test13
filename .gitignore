@@ -1,7 +1,1 @@
-```
-# JSON files that appear to be build artifacts or temporary files
-*.json
-
-# If this is a specific book file that gets regenerated, you might want to be more specific
-# book_*.json
-```
+Nothing should be ignored based on the provided file changes. The added files (README_template.md, b83eaf53.md) are markdown files which are source/config files and should not be ignored.
