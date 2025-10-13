@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added file `redis_script_abc123xyz.py` is a source code file that should be tracked in version control.
+Nothing should be ignored based on the provided file changes. The added file `get_user_info_random_cmd.ps1` is a PowerShell script file, which is source code and should be tracked in version control.
