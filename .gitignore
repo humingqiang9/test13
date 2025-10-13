@@ -1,15 +1,4 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-find_max
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Output files
-output_*.txt
+# Configuration files
+config_*.xml
 ```
