@@ -1,27 +1,27 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
+*.beam
+*.ez
+*.plt
+*.dump
 
-# Temporary files
-*.tmp
+# Dependencies
+_deps/
+_build/
+cover/
+erl_crash.dump
+
+# Editors
+.vscode/
+.idea/
 *.swp
 *.swo
 
-# Logs
-*.log
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
+
+# Logs
+*.log
 ```
