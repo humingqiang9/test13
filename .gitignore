@@ -1,39 +1,8 @@
 ```
-# Python
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-
-# Environment
-.venv/
-venv/
-env/
-ENV/
-
-# Logs
-*.log
-
-# Temporary files
+#Temp files
 *.tmp
 *.temp
-*~
-.DS_Store
-Thumbs.db
 
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build artifacts
-dist/
-build/
-*.egg-info/
+#Process files
+processes_*.txt
 ```
