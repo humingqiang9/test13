@@ -1,7 +1,1 @@
-```
-# SQL query files (if they are generated/temporary)
-*.sql
-
-# If this SQL file is a generated artifact, keep it ignored
-# Otherwise, remove the above line if it's a source file
-```
+Nothing needs to be added to .gitignore for this change list. The added file `backup_script.sh` is a source script file that should be tracked in version control.
