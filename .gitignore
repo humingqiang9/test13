@@ -1,22 +1,8 @@
 ```
-# Compiled and build artifacts
-*.css.map
-*.min.css
+# SQL query files (if they are temporary/derived)
+*.sql
 
-# Temp files
-*.tmp
-*.temp
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
+# If this SQL file is a generated/temporary query result, you might want to ignore it
+# Otherwise, if it's a source SQL file, remove this line
+query_*.sql
 ```
