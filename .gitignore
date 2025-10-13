@@ -1,7 +1,1 @@
-```
-# Puppet-related ignores
-*.pp.bak
-*.pp~
-
-
-```
+(person_12345.rb is a source code file, so no .gitignore rules needed)
