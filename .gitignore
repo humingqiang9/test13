@@ -1,44 +1,7 @@
 ```
-# Compiled files
-*.class
-
-# Dependencies
-lib/
-libs/
-jars/
-
-# Build artifacts
-build/
-dist/
-target/
-
-# IDE files
-.vscode/
-.idea/
-*.iml
-*.ipr
-*.iws
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# OS files
-.DS_Store
-Thumbs.db
-
-# Archives
-*.zip
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.gz
-*.bz2
-*.xz
-*.7z
-*.rar
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+sort_array_42
 ```
