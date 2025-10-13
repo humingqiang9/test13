@@ -1,31 +1,35 @@
 ```
-# Dependencies
-.dart_tool/
-.packages
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
 
-# Build artifacts
+# Dependencies
+target/
 build/
 dist/
 
-# Logs
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
 *.swp
+
+# Editors
+.vscode/
+.idea/
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
 ```
