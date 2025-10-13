@@ -1,7 +1,7 @@
 ```
-# JSON files that appear to be build artifacts or temporary files
-*.json
-
-# If this is a specific book file that gets regenerated, you might want to be more specific
-# book_*.json
+# R-specific ignores
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
 ```
