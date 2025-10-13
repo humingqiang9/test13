@@ -1,45 +1,90 @@
 ```
-# Compiled and build artifacts
-*.css.map
-*.min.css
+# Generated from file changes
+# Thrift files - ignore compiled artifacts
+*.thrift.g
+*.thrift.c
+*.thrift.h
+*.thrift.js
+*.thrift.py
+*.thrift.rb
+*.thrift.java
+*.thrift.php
+*.thrift.go
+*.thrift.swift
+*.thrift.perl
+*.thrift.csharp
+*.thrift.cpp
+*.thrift.st
+*.thrift.erl
+*.thrift.rs
+*.thrift.d
+*.thrift.lua
+*.thrift.hs
+*.thrift.cl
+*.thrift.ml
+*.thrift.x
+*.thrift.as
+*.thrift.js
+*.thrift.go
+*.thrift.py
+*.thrift.rb
+*.thrift.php
+*.thrift.java
+*.thrift.cpp
+*.thrift.csharp
+*.thrift.perl
+*.thrift.swift
+*.thrift.erl
+*.thrift.rs
+*.thrift.d
+*.thrift.lua
+*.thrift.hs
+*.thrift.cl
+*.thrift.ml
+*.thrift.x
+*.thrift.as
+*.thrift.js
 
-# Temp files
-*.tmp
-*.temp
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Dependencies
+# Dependencies and build directories
 node_modules/
 venv/
 .venv/
 __pycache__/
 *.egg-info/
-dist/
 build/
+dist/
 target/
 .gradle/
 .mypy_cache/
 .pytest_cache/
+.coverage
 coverage/
 htmlcov/
-.coverage
 
-# System files
+# Editor and system files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
 .DS_Store
 Thumbs.db
+.env
+.env.local
+.env.*
+
+# Binary and compiled files
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+*.class
+*.pyc
+*.pyo
+*.o
 
 # Compressed files
 *.zip
