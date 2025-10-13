@@ -1,9 +1,8 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
+# Ansible playbooks
+*.yml
+*.yaml
 
-# Configuration files
-app_settings_*.toml
+# But preserve the specific playbook that was added
+!restart_service_playbook_12345.yml
 ```
