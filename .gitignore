@@ -1,26 +1,58 @@
 ```
-# Serverless framework
-.serverless/
-.sls/
-.sls-local/
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
 
 # Dependencies
-node_modules/
+target/
+build/
 
 # Logs and temp files
 *.log
 *.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
+*.swp
 
 # Editors
 .vscode/
 .idea/
 
-# OS
+# Environment
+.env
+.env.local
+.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage*
+.nox/
+.pytest_cache/
+.mypy_cache/
+
+# Java
+*.jar
+*.war
+*.ear
+*.class
+*.gradle/
+.gradle
+!gradle.properties
+*~
 .DS_Store
 Thumbs.db
 ```
