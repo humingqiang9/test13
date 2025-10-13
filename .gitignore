@@ -1,25 +1,24 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.hi
-
-# Dependencies
-dist/
-build/
-cabal-dist/
-.stack-work/
-
-# Logs and temp files
+# Ansible artifacts
+*.retry
 *.log
-*.tmp
-*.swp
 
-# Editors
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
+*.tmp
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Logs
+*.log
 ```
