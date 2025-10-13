@@ -1,1 +1,23 @@
-(check_disk_usage.sh is a shell script file, which is source code, so no need to ignore)
+```
+# Generated files
+output_*.json
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+```
