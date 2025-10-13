@@ -1,1 +1,9 @@
-(random_macro_f2c67389.vba)
+```
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+```
