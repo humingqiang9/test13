@@ -1,1 +1,1 @@
-Nothing should be ignored since only a source code file (.pl - Perl file) was added and no build artifacts, dependencies, or temporary files are present in the changes.
+Nothing to ignore - the change list contains only a source code file (.adb) without any build artifacts, dependencies, or temporary files.
