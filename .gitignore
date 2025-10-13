@@ -1,6 +1,4 @@
 ```
-# PowerShell/Windows files
-*.ps1~
-*.psd1~
-*.psm1~
+# GraphQL schema files
+schema.graphql
 ```
