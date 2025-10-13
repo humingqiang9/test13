@@ -2,32 +2,52 @@
 # Compiled and build artifacts
 *.pyc
 __pycache__/
+*.o
+*.obj
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.annot
+*.spot
+*.spit
+*.cmt
+*.cmti
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+.opam/
+.dune/
+.dub/
+esy.lock/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
 
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Python cache
-.mypy_cache/
-.pytest_cache/
+# OCaml/Reason specific
+*.native
+*.byte
+*.top
+*.topi
+*.cmt
+*.cmti
+*.cmi
+*.cmo
+*.cmx
+*.cma
+*.cmxa
+*.cmxs
+*.annot
+*.spot
+*.spit
+*.d.byte
+*.d.native
+*.exe
+*.out
 ```
