@@ -1,7 +1,5 @@
-```
-# Puppet-related ignores
-*.pp.bak
-*.pp~
+(book_data.xml is a source data file, not a build artifact, dependency, or temp file - so no ignores needed)
 
+```gitignore
 
 ```
