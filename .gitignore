@@ -1,1 +1,36 @@
-(db_connect_52b1a3d.php is a source code file, so no files in the changeset match the criteria for ignoring - only a PHP source file was added, no build artifacts, dependencies, or temp files)
+```
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
+
+# Dependencies
+texmf-var/
+.texpadtmp/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+```
