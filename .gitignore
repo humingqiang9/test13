@@ -1,19 +1,27 @@
 ```
-# Environment
-.env
-.env.local
-.env.*
+# Dependencies
+node_modules/
+
+# Compiled and build artifacts
+dist/
+build/
+*.js.map
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+.env.*
+
 # Editors
 .vscode/
 .idea/
 
-# Python
+# Python (if Python files exist)
 __pycache__/
 *.pyc
 *.pyo
@@ -22,34 +30,6 @@ __pycache__/
 venv/
 .venv/
 .env
-.env.local
-.pytest_cache/
-.mypy_cache/
-.coverage
-htmlcov/
-
-# Node.js
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-dist/
-build/
-
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
-target/
-.gradle/
-julia-*/
-zig*/
 
 # System files
 .DS_Store
@@ -57,6 +37,9 @@ Thumbs.db
 
 # Coverage
 coverage/
+htmlcov/
+.coverage
+*.coverage
 
 # Compressed files
 *.zip
