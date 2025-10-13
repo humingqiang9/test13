@@ -1,27 +1,5 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+(postgres_connect_5b8f2d.py is a source file, so no .gitignore rules needed)
 
-# Dependencies
-vendor/
-composer.lock
+```python
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
 ```
