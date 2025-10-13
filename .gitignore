@@ -1,49 +1,53 @@
 ```
-# Build system
-Makefile
+# Compiled and build artifacts
+*.fsx
+*.fsscript
+*.fsi
+*.dll
+*.exe
+*.pdb
+*.optdata
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
 
 # Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
+.paket/
+packages/
+bin/
+obj/
 
-# Compiled files
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-
-# Distribution artifacts
-dist/
-build/
-coverage/
-htmlcov/
-.coverage
-
-# Editor/IDE files
-.vscode/
-.idea/
+# Editors
+.vs/
+.vim/
 *.swp
 *.swo
-*.tmp
 
-# System files
-.DS_Store
-Thumbs.db
+# Logs
 *.log
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build output
+debug/
+release/
+out/
+target/
+
+# Temp files
+*.tmp
+*~
 ```
+
+Wait, I need to reconsider this. The file `square_function.fs` is a F# source file, and there are no build artifacts, dependency directories, or temporary files in the changes list. This appears to be just a source code file addition.
+
+(empty)
