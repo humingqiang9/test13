@@ -1,35 +1,18 @@
 ```
-# Database files
-*.db
-*.sql
+# Compiled and build artifacts
+*.pl~
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Build directories
-dist/
-build/
-target/
-
-# Dependencies
-node_modules/
-.venv/
-venv/
+# Environment
+.env
+.env.local
+*.env.*
 ```
