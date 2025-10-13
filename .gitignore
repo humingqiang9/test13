@@ -1,17 +1,26 @@
 ```
-# Generated files
-output_*.json
+# Dependencies
+.dart_tool/
+.packages
 
-# Logs and temp files
+# Build outputs
+build/
+*.apk
+*.aab
+*.app
+*.exe
+*.dll
+*.so
+
+# Logs
 *.log
-*.tmp
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editors
+# Editor
 .vscode/
 .idea/
 *.swp
