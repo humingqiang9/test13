@@ -1,5 +1,26 @@
-(mongo_insert.py and script_v9l2lx6a.py are both .py files, which are source code files and should not be ignored according to rule 7. The change list contains only source files and no build artifacts, dependencies, or temp files, so according to rule 6, output nothing.)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.hi
 
-```python
+# Dependencies
+.stack-work/
+.cabal-sandbox/
+dist/
+dist-newstyle/
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
