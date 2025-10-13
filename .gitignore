@@ -1,4 +1,34 @@
 ```
-# Shader files
-*.fs
+# VBA specific ignores
+*.obj
+*.tlb
+*.err
+*.exp
+*.lib
+*.pdb
+*.ilk
+*.aps
+*.ncb
+*.sdf
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Office files
+*.tmp
+*.temp
+*.log
+*.cache
+*.local
+
+# Editor/IDE files
+*.swp
+*.swo
+*.tmp
+*.temp
+
+# System files
+.DS_Store
+Thumbs.db
 ```
