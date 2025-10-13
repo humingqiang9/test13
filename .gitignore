@@ -1,11 +1,22 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
+*.d
+*.o
+*.obj
 
 # Dependencies
-vendor/
-composer.lock
+Pods/
+Carthage/
+.swiftPM/
+
+# Build directories
+build/
+DerivedData/
+*.build/
 
 # Logs and temp files
 *.log
@@ -20,8 +31,9 @@ composer.lock
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# System files
+# macOS
 .DS_Store
-Thumbs.db
 ```
