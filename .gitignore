@@ -1,20 +1,22 @@
 ```
-# R-specific ignores
-*.RData
-*.Rhistory
-.Rproj.user/
-.Rprofile.swp
-
-# Compiled and build artifacts
+# Compiled Haskell files
+*.hi
 *.o
-*.so
-*.dll
-*.dylib
-*.a
+*.dyn_hi
+*.dyn_o
+
+# Haskell build artifacts
+dist/
+dist-newstyle/
+.cabal-sandbox/
+cabal-dev/
+*.prof
+*.v1ix
+*.tix
 
 # Dependencies
-renv/
-packrat/
+.stack-work/
+.hie/
 
 # Logs and temp files
 *.log
@@ -24,13 +26,20 @@ packrat/
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# System files
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
