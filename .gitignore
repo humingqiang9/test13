@@ -3,15 +3,21 @@
 *.class
 
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
+lib/
+libs/
+jars/
 
-# Editors
+# Build artifacts
+build/
+dist/
+target/
+
+# IDE files
 .vscode/
 .idea/
-*.swp
-*.swo
+*.iml
+*.ipr
+*.iws
 
 # Logs
 *.log
@@ -21,17 +27,18 @@ __pycache__/
 .env.local
 *.env.*
 
-# System files
+# OS files
 .DS_Store
 Thumbs.db
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-dist/
-build/
-target/
+# Archives
+*.zip
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.gz
+*.bz2
+*.xz
+*.7z
+*.rar
 ```
