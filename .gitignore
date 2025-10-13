@@ -1,7 +1,45 @@
 ```
-# R-specific ignores
-*.RData
-*.Rhistory
-*.Rproj.user/
-.Rproj.user/
+# Build artifacts and compiled files
+*.dll
+*.exe
+*.obj
+*.pdb
+*.unity3d
+*.asset
+*.prefab
+*.meta
+
+# Unity specific
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+*.sln
+*.csproj
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.unityproj
+*.target
+*.targetopt
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
 ```
