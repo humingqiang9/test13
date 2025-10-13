@@ -1,7 +1,1 @@
-```
-# Puppet-related ignores
-*.pp.bak
-*.pp~
-
-
-```
+Nothing to output - the added file 'RandomHttpService.ts' is a source code file and should not be ignored.
