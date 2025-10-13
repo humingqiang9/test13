@@ -1,53 +1,6 @@
 ```
-# Compiled and build artifacts
-*.fsx
-*.fsscript
-*.fsi
-*.dll
-*.exe
-*.pdb
-*.optdata
-*.suo
-*.user
-*.userosscache
-*.sln.docstates
-
-# Dependencies
-.paket/
-packages/
-bin/
-obj/
-
-# Editors
-.vs/
-.vim/
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# OS generated files
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# Build output
-debug/
-release/
-out/
-target/
-
-# Temp files
 *.tmp
-*~
+*.swp
+*.log
+tmp.*.kt
 ```
-
-Wait, I need to reconsider this. The file `square_function.fs` is a F# source file, and there are no build artifacts, dependency directories, or temporary files in the changes list. This appears to be just a source code file addition.
-
-(empty)
