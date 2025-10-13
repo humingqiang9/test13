@@ -1,7 +1,1 @@
-```
-# SQL query files (if they are generated/temporary)
-*.sql
-
-# If this SQL file is a generated artifact, keep it ignored
-# Otherwise, remove the above line if it's a source file
-```
+Nothing should be ignored since the added file `focusDirective.vue` is a source code file (Vue component) and no build artifacts, dependencies, or temporary files are present in the changes.
