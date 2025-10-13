@@ -1,4 +1,7 @@
-```toml
-# Configuration files
-*.toml
+```
+# SQL query files (if they are temporary/generated)
+*.sql
+
+# If this is a specific query file that gets generated, you might want to ignore it
+query_*.sql
 ```
