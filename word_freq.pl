@@ -1,0 +1,12 @@
+a: 1
+and: 1
+are: 2
+contains: 1
+file: 2
+is: 1
+not: 1
+repeated: 1
+some: 3
+test: 1
+this: 2
+words: 2
