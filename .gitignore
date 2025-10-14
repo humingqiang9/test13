@@ -1,8 +1,26 @@
 ```
-#Temp files
-*.tmp
-*.temp
+# Julia-specific ignores
+*.ji
+*.jl.c
+*.jl.o
+*.jl.so
+*.jl.dylib
+*.jl.dll
 
-#Process files
-processes_*.txt
+# Build artifacts
+build/
+dist/
+lib/
+deps/
+
+# Dependencies
+.julia/
+Manifest.toml
+Project.toml.bak
+
+# General ignores
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
 ```
