@@ -1,1 +1,44 @@
-Nothing needs to be added to .gitignore for this change list. The added files (filter_even.js and iRSu2cL5MM.json) are source/config files that should be tracked in version control.
+```
+# Configuration files
+*.yml
+*.yaml
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+.env/
+pyvenv.cfg
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+.tox/
+.coverage
+htmlcov/
+
+# System files
+.DS_Store
+Thumbs.db
+```
