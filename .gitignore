@@ -1,55 +1,21 @@
 ```
-# Compiled and build artifacts
-*.dll
-*.exe
-*.so
-*.a
-*.obj
-*.out
-*.pdb
-*.ilk
-
-# Unity specific
-Library/
-Temp/
-Obj/
-Build/
-Builds/
-*.unitypackage
-*.userprefs
-*.sln
-*.csproj
-*.user
-*.pidb
-*.booproj
-*.svd
-*.pdb.meta
-*.pidb.meta
+# Compiled files
+*.hi
+*.o
 
 # Dependencies
-Packages/
-node_modules/
-.venv/
-venv/
-__pycache__/
-*.egg-info/
+.cabal-sandbox/
+dist/
+dist-newstyle/
+.cabal/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # System files
 .DS_Store
