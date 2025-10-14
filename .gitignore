@@ -1,8 +1,28 @@
 ```
-# Ansible playbooks
-*.yml
-*.yaml
+# API response files
+api_response_*.json
 
-# But preserve the specific playbook that was added
-!restart_service_playbook_12345.yml
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+.env/
 ```
