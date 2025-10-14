@@ -1,1 +1,34 @@
-Nothing should be ignored based on the provided file changes. The added file 'PuppetNetworkConfig.rb' is a source code file that should be tracked in version control.
+```
+# Elixir specific ignores
+*.beam
+*.ez
+.erlang.cookie
+.eunit
+.coverage
+.cover/
+
+# Dependencies
+deps/
+_build/
+ebin/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
