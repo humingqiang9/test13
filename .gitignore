@@ -1,25 +1,5 @@
 ```
-# Compressed files
-*.tar.gz
-
-# Scala specific
-*.class
-*.jar
-*.scala_bak
-target/
-
-# Dependencies
-lib_managed/
-project/project/
-project/target/
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
+# Data files
+*.csv
+*.sql
 ```
