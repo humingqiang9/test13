@@ -1,3 +1,36 @@
-(restart_service_playbook_2025.yml is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# TypeScript/JavaScript build artifacts
+*.js
+*.tsbuildinfo
+dist/
+build/
+*.min.js
+*.bundle.js
 
-(empty - output nothing)
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage
+coverage/
+htmlcov/
+*.coverage
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
