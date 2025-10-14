@@ -1,1 +1,7 @@
-Nothing should be ignored since only a Swift source file was added without any build artifacts, dependencies, or temporary files.
+```
+# Zig installation
+zig-linux-x86_64-0.13.0/
+
+# Compressed files
+*.tar.xz
+```
