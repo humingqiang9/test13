@@ -1,43 +1,52 @@
 ```
-#Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Docker related
+Dockerfile.go_app
 
-#Dependencies
+# Dependencies
 node_modules/
 venv/
 .venv/
 __pycache__/
-dist/
-build/
+.mypy_cache/
+.pytest_cache/
 target/
 .gradle/
 
-#Logs and temp files
+# Compiled files
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+
+# Build artifacts
+dist/
+build/
+coverage/
+htmlcov/
 *.log
 *.tmp
-*.swp
-*.swo
 
-#Environment
+# Environment
 .env
 .env.local
 *.env.*
 
-#Editors
+# Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-#System files
+# System
 .DS_Store
 Thumbs.db
 
-#Common compressed files
+# Compressed files
 *.zip
 *.gz
 *.tar
