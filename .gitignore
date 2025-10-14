@@ -1,4 +1,28 @@
 ```
-# GraphQL schema files
-schema.graphql
+# Dart tooling
+.dart_tool/
+.dart_server/
+
+# Dependencies
+.pub/
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
