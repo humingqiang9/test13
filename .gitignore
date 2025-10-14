@@ -1,35 +1,33 @@
 ```
 # Compiled and build artifacts
-*.class
 *.o
 *.obj
 *.out
 
 # Dependencies
-target/
-build/
-dist/
+vendor/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
 # Environment
 .env
 .env.local
 *.env.*
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Editors
+.vscode/
+.idea/
 
-# System files
-.DS_Store
-Thumbs.db
+# Build directories
+build/
+dist/
+target/
+
+# Package management
+node_modules/
+__pycache__/
+*.egg-info/
 ```
