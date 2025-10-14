@@ -1,7 +1,19 @@
 ```
-# Zig installation
-zig-linux-x86_64-0.13.0/
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-# Compressed files
-*.tar.xz
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
