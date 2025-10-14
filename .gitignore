@@ -1,1 +1,24 @@
-Nothing should be ignored based on the provided file changes. The added file `disk_check_script.sh` is a source script file that should be tracked in version control.
+```
+# Ansible related
+*.retry
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+```
