@@ -1,48 +1,52 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Julia-related directories and files
+julia-*/
+.fuse_hidden*
+
+# Dependencies and packages
+.julia/
+*.jl.c
+
+# Build artifacts and temp files
 *.o
-*.obj
-*.class
-*.exe
-*.dll
 *.so
+*.dylib
+*.dll
 *.a
-*.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
-
-# Logs and temp files
-*.log
+*.lib
+build/
+dist/
 *.tmp
-*.swp
-*.swo
+*.temp
 
-# Editors
+# Logs
+*.log
+
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Environment files
+.env
+.env.local
+*.env.*
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Build directories
-dist/
-build/
-target/
-.gradle/
+# Python-related (if any mixed projects)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
 # Compressed files
 *.zip
