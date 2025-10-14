@@ -1,3 +1,33 @@
-(restart_service_playbook.yml is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# R-specific files
+*.Rproj.user/
+.Rhistory
+.RData
+.Rproj
 
-(empty - output nothing)
+# Compiled and build artifacts
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+
+# Dependencies
+.Rprofile
+renv/
+packrat/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.Rproj.user/
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
