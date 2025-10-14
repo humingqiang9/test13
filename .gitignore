@@ -1,7 +1,1 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-sort_array_9f3b1a
-```
+Nothing should be ignored since only a Kotlin source file was added.
