@@ -1,1 +1,17 @@
-Nothing should be ignored since the added file `grades_3291a09a.lua` is a source code file (.lua extension) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Query files (if they are generated/temporary)
+*.sql
+
+# If this SQL file is part of a larger project with common artifacts,
+# you might want to consider typical ignores like:
+# *.log
+# *.tmp
+# .env
+# __pycache__/
+# node_modules/
+# dist/
+# build/
+# .vscode/
+# .idea/
+# .gitignore
+```
