@@ -1,1 +1,15 @@
-(db_connect_52b1a3d.php is a source code file, so no files in the changeset match the criteria for ignoring - only a PHP source file was added, no build artifacts, dependencies, or temp files)
+```
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+```
