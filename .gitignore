@@ -1,21 +1,29 @@
 ```
-# Generated files
-output_*.json
+# Compiled and build artifacts
+*.beam
+*.ez
+*.app
+ebin/
+_build/
 
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
+# Dependencies
+deps/
+mix.lock
 
 # Editors
 .vscode/
 .idea/
 *.swp
 *.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
 
 # OS
 .DS_Store
