@@ -1,1 +1,34 @@
-Nothing should be ignored since the added file 'jInc0fFc9hs1.py' is a source code file (.py extension) and there are no build artifacts, dependencies, or temporary files in the changes list.
+```ts
+// Compiled and build artifacts
+*.js
+*.js.map
+*.tsbuildinfo
+
+// Dependencies
+node_modules/
+
+// Environment
+.env
+.env.local
+.env.*
+
+// Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+// Logs and temp files
+*.log
+*.tmp
+
+// Coverage and testing
+coverage/
+htmlcov/
+.nyc_output/
+*.coverage
+
+// OS generated files
+.DS_Store
+Thumbs.db
+```
