@@ -1,20 +1,23 @@
 ```
-# Jenkins artifacts
-build/
-target/
-dist/
-out/
-bin/
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
 node_modules/
-.venv/
 venv/
-__pycache__/
-*.egg-info/
-.Python/
-julia-*/
-zig*/
+.venv/
+.env
+.env.local
+.env.*
 
 # Logs and temp files
 *.log
@@ -22,46 +25,30 @@ zig*/
 *.swp
 *.swo
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS
+# System files
 .DS_Store
 Thumbs.db
 
 # Coverage
-.coverage
 coverage/
 htmlcov/
+.coverage
 
-# Python
-*.pyc
-*.pyo
-*.pyd
-.Python
-__pycache__/
-.pytest_cache/
+# Build directories
+dist/
+build/
+target/
+.gradle/
+
+# Python specific
 .mypy_cache/
+.pytest_cache/
 
-# Compiled
-*.class
-*.o
-*.obj
-*.so
-*.dll
-*.exe
-*.a
-*.out
-
-# Compressed
+# Compressed files
 *.zip
 *.gz
 *.tar
