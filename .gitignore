@@ -1,40 +1,4 @@
-```gitignore
-# R build artifacts
-*.RData
-*.Rhistory
-.Rproj.user/
-.Rprofile
-.Rbuildignore
-
-# Plots and output files
-*.png
-*.jpg
-*.jpeg
-*.pdf
-*.svg
-*.eps
-*.tiff
-*.bmp
-*.gif
-
-# Temporary files
-*.tmp
-*.temp
-*~
-.swp
-.swo
-
-# Environment and cache
-.Renviron
-.Rprofile
-.Rhistory
-.RData
-.Ruserdata/
-.cache/
-
-# Output directories
-output/
-plots/
-figures/
-results/
+```
+#Generated based on detected files
+*.json
 ```
