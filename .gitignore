@@ -1,15 +1,1 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.hs~
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vim/
-.emacs.d/
-```
+Nothing should be ignored based on the provided file changes. The added files (`get_current_user_info.sh` and `user_info_ff22f290.sh`) are shell script files which appear to be source code rather than build artifacts, dependencies, or temporary files.
