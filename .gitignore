@@ -1,16 +1,1 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Executables
-find_max
-
-# Logs and temp files
-*.tmp
-*.log
-
-# Results/outputs
-*.txt
-```
+Nothing should be ignored based on the provided file changes. The added file 'connect_to_postgres.py' is a source code file that should be tracked in version control.
