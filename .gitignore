@@ -1,22 +1,4 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.o
-*.obj
-
-# Dependencies
-deps/
-_build/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Erlang-specific
-ebin/
+# GraphQL schema files (if generated)
+schema.graphql
 ```
