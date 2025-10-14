@@ -1,34 +1,24 @@
-```ts
-// Compiled and build artifacts
-*.js
-*.js.map
-*.tsbuildinfo
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.exe
 
-// Dependencies
-node_modules/
+# Dependencies
+build/
 
-// Environment
-.env
-.env.local
-.env.*
-
-// Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-// Logs and temp files
+# Logs and temp files
 *.log
 *.tmp
+*.swp
 
-// Coverage and testing
-coverage/
-htmlcov/
-.nyc_output/
-*.coverage
+# Editors
+.vscode/
+.idea/
 
-// OS generated files
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+*.env.*
 ```
