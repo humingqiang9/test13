@@ -1,28 +1,61 @@
-```zig
-# Zig build artifacts
-zig-cache/
-zig-out/
-*.zig-cache
+```
+# Compiled and build artifacts
+*.dll
+*.exe
+*.obj
+*.lib
+*.so
+*.dylib
+*.class
+*.pyc
+__pycache__/
+*.o
+
+# Unity specific
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+*.unitypackage
+*.userprefs
+*.pidb
+*.sln
+*.csproj
+*.user
+*.userosscache
+*.unity-test-report
 
 # Dependencies
-deps/
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.
 
 # Logs and temp files
 *.log
 *.tmp
-
-# Environment
-.env
-.env.local
-.env.*
+*.swp
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Distribution / packaging
+dist/
+build/
+*.egg
+*.egg-info/
+*.whl
 ```
