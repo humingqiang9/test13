@@ -1,13 +1,14 @@
 ```
 # Compiled and build artifacts
-*.class
 *.o
 *.obj
+*.mod
+*.smod
+*.exe
 
 # Dependencies
-lib/
-target/
 build/
+dist/
 
 # Logs and temp files
 *.log
@@ -20,6 +21,5 @@ build/
 
 # Environment
 .env
-.env.local
-*.env.*
+.env.
 ```
