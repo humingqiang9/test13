@@ -1,1 +1,1 @@
-(index.html is a source file, so no .gitignore content needed)
+Nothing should be ignored in this case, as the only added file is a source code file (.js) without any build artifacts, dependencies, or temporary files in the changes.
