@@ -1,25 +1,33 @@
 ```
 # Compiled and build artifacts
-*.o
+*.fsi
+*.fsx
+*.dll
+*.exe
+*.pdb
+*.cache
+*.bin
 *.obj
-*.hi
 
 # Dependencies
-dist/
-build/
-cabal-dist/
-.stack-work/
+.paket/
+packages/
+bin/
+obj/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
-
-# System files
-.DS_Store
-Thumbs.db
+*.userprefs
+*.user
 ```
