@@ -12,4 +12,22 @@
 *.fdb_latexmk
 *.synctex.gz
 *.pdf
+
+# Dependencies
+texmf-var/
+.texpadtmp/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
 ```
