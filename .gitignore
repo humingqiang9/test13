@@ -5,54 +5,21 @@
 *.obj
 
 # Dependencies
+lib/
+libs/
 target/
-build/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
 # Environment
 .env
 .env.local
-.env.*
+.env.
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage*
-.nox/
-.pytest_cache/
-.mypy_cache/
-
-# Java
-*.jar
-*.war
-*.ear
-*.class
-*.gradle/
-.gradle
-!gradle.properties
-*~
-.DS_Store
-Thumbs.db
+# Editors
+.vscode/
+.idea/
 ```
