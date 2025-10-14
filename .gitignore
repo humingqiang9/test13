@@ -1,28 +1,35 @@
 ```
-# Dart tooling
-.dart_tool/
-.dart_server/
+# Compiled files
+*.o
+*.obj
+*.hi
+*.chi
+*.chs
 
 # Dependencies
-.pub/
-packages/
-
-# Build artifacts
-build/
+.stack-work/
+.cabal-sandbox/
+cabal-dev/
 dist/
+dist-newstyle/
+*.cabal.project.local
+cabal.project.local~
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
 
 # Environment
 .env
 .env.local
 *.env.*
-
-# Editors
-.vscode/
-.idea/
 
 # OS generated files
 .DS_Store
