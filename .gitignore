@@ -1,21 +1,22 @@
 ```
-# Compiled and build artifacts
-*.css.map
-*.min.css
-
-# Temp files
-*.tmp
-*.temp
-
-# Logs
-*.log
-
-# Environment
+# Environment files
 .env
 .env.local
 .env.*
 
-# Editors
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
@@ -26,20 +27,28 @@ node_modules/
 venv/
 .venv/
 __pycache__/
-*.egg-info/
+.mypy_cache/
+.pytest_cache/
+.julia/
+.zig/
+
+# Build artifacts
 dist/
 build/
 target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+*.exe
+*.dll
+*.so
+*.a
+*.o
+*.obj
+*.out
+*.pyc
+
+# Coverage reports
 coverage/
 htmlcov/
 .coverage
-
-# System files
-.DS_Store
-Thumbs.db
 
 # Compressed files
 *.zip
