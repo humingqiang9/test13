@@ -1,5 +1,16 @@
-```bash
-# No build artifacts, dependencies, or temp files detected in changes
-# Only backup_script.sh was added, which appears to be a source file
-# No ignores needed
+```
+*.f90~
+*.f90.o
+*.f90.obj
+*.mod
+*.so
+*.a
+*.exe
+*.out
+*.tmp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
 ```
